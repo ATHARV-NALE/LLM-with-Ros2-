@@ -1,0 +1,39 @@
+# ROS 2 build / build-time directories
+build/
+install/
+log/
+
+# Environment configurations and secrets
+.env
+.env.*
+.env.local
+
+# Python files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editor / IDE configuration files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

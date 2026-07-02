@@ -1,0 +1,9 @@
+# Request
+string prompt            # Natural-language mission command
+
+---
+# Response
+string mission_json      # Raw JSON string emitted by the LLM
+bool   success           # True if LLM produced parseable JSON
+string error             # Empty on success; reason on failure
+string model_used           

@@ -1,0 +1,8 @@
+build/
+install/
+log/
+.git/
+**/.git/
+**/__pycache__/
+*.pyc
+WRITEUP.md
